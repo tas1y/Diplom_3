@@ -1,1 +1,0 @@
-{"uuid": "c20aa1e8-7ede-47a1-8892-256fd1511366", "children": ["d7d9102a-738a-4ae7-a05b-701b4c5fd3a5"], "befores": [{"name": "Запуск драйвера", "status": "passed", "start": 1757280382593, "stop": 1757280385236}], "afters": [{"name": "Запуск драйвера::0", "status": "passed", "start": 1757280400951, "stop": 1757280403090}], "start": 1757280382593, "stop": 1757280403090}

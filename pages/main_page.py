@@ -15,7 +15,7 @@ class MainPage(BasePage):
     @allure.step('Ожидаем загрузки главной страницы')
     def wait_for_load_main_page(self):
         self.wait_for_url(urls.BASE_URL)
-        self.find_element_with_wait(MPL.INGREDIENTS_LIST)
+        self.find_element_with_wait(MPL.INGREDIENTS)
 
     @allure.step('Кликаем по кнопке "Лента заказов"')
     def click_feed_button(self):
@@ -41,11 +41,10 @@ class MainPage(BasePage):
     def check_visibility_modal(self):
         return self.check_visibility_of_element(MPL.INGREDIENT_MODAL_HEADER)
 
-    @allure.step('Выбираем ингредиент из списка')
+    @allure.step('Выбираем ингредиент')
     def choose_ingredient(self):
-        ingredients = self.driver.find_elements(*MPL.INGREDIENTS_LIST)
-        selected_ingredient = choice(ingredients)
-        return selected_ingredient
+        ingredients = self.find_element_with_wait(MPL.INGREDIENTS)
+        return ingredients
 
     @allure.step('Добавляем выбранный ингредиент в заказ')
     def add_ingredient(self, ingredient):
