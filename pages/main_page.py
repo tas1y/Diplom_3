@@ -2,7 +2,6 @@ import allure
 import urls
 from locators.main_page_locators import MainPageLocators as MPL
 from pages.base_page import BasePage
-from random import choice
 
 
 class MainPage(BasePage):
